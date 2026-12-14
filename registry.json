@@ -6,7 +6,7 @@
       "name": "MakerEdu Hardware",
       "version": "1.0.3",
       "author": "MakerEduVN",
-      "buyUrl": "https://hshop.vn/search?q=(*mke*)%20OR%20mke&type=product"
+      "buyUrl": "https://hshop.vn/search?q=(*mke*)%20OR%20mke&type=product",
       "description": "Hardware Extension by MakerEdu.vn",
       "iconURL": "icons/mkl_vn_010002.jpg",
       "downloadUrl": "extensions/mkl_vn_010003.zip",
